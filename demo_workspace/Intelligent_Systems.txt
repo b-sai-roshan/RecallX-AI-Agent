@@ -1,0 +1,7 @@
+Intelligent Systems Seminar Notes
+=================================
+Discussion on AI agents, tool-augmented reasoning, and memory systems:
+- Short-term working state tracks current goals and tool outputs.
+- Long-term persistent memory in SQLite retains user preferences, project facts,
+  and document annotations across sessions.
+- Combining local vector search with cloud LLM reasoning balances privacy and quality.

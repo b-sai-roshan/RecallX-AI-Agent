@@ -104,7 +104,7 @@ RecallX/
    Open `.env` and replace `your_api_key_here` with your Google AI Studio API key:
    ```env
    GEMINI_API_KEY=your_actual_gemini_api_key
-   GEMINI_MODEL=gemini-2.5-flash
+   GEMINI_MODEL=gemini-3.5-flash-lite
    ```
    *(Never commit `.env` to GitHub. RecallX also works locally in offline mode for semantic search and memory if no API key is configured.)*
 

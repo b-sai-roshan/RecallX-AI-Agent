@@ -68,8 +68,8 @@ class Settings:
         default_factory=lambda: os.getenv("GEMINI_API_KEY", "").strip()
     )
     gemini_model: str = field(
-        default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
-        or "gemini-2.5-flash"
+        default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+        or "gemini-3.5-flash-lite"
     )
 
     # Local embedding & voice models
@@ -105,8 +105,8 @@ class Settings:
         load_dotenv(dotenv_path=self.base_dir / ".env", override=True)
         self.gemini_api_key = os.getenv("GEMINI_API_KEY", "").strip()
         self.gemini_model = (
-            os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
-            or "gemini-2.5-flash"
+            os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+            or "gemini-3.5-flash-lite"
         )
         self.embedding_model = (
             os.getenv("EMBEDDING_MODEL", "all-MiniLM-L6-v2").strip()
